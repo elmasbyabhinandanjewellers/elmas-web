@@ -8,25 +8,25 @@ const priceCards = [
   {
     title: "Under ₹6K",
     image:
-      "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.54.22.jpg",
+      "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.54.22.jpg",
     href: "/shop?maxPrice=6000&limit=100",
   },
   {
     title: "Under ₹15K",
     image:
-      "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.54.16.jpg",
+      "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.54.16.jpg",
     href: "/shop?maxPrice=15000&limit=100",
   },
   {
     title: "Under ₹25K",
     image:
-      "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.54.09.jpg",
+      "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.54.09.jpg",
     href: "/shop?maxPrice=25000&limit=100",
   },
   {
     title: "Under ₹30K",
     image:
-      "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.54.05.jpg",
+      "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.54.05.jpg",
     href: "/shop?minPrice=30000&limit=100",
   },
 ];

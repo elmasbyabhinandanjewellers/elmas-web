@@ -5,18 +5,18 @@ import Image from "next/image";
 import { getOptimizedImageUrl } from "@/lib/cloudinary";
 
 const eventImages = [
-  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/_DSC4812.jpg",
-  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/_DSC4776.jpg",
-  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.43.jpg",
-  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.39.jpg",
-  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.39_1.jpg",
-  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.40.jpg",
-  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.40_1.jpg",
-  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.41.jpg",
-  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.42.jpg",
-  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.43_1.jpg",
-  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.41_3.jpg",
-  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.41_2.jpg",
+  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/_DSC4812.jpg",
+  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/_DSC4776.jpg",
+  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.43.jpg",
+  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.39.jpg",
+  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.39_1.jpg",
+  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.40.jpg",
+  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.40_1.jpg",
+  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.41.jpg",
+  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.42.jpg",
+  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.43_1.jpg",
+  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.41_3.jpg",
+  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.50.41_2.jpg",
 ];
 
 const tileCount = 12;

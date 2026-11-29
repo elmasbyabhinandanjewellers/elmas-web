@@ -43,7 +43,7 @@ export default function MeetOurCEO() {
               <div className="relative rounded-[2rem] border border-cream-300 p-3 shadow-2xl">
                 <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem] bg-[#DFD8D8]">
                   <Image
-                    src={getOptimizedImageUrl("https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.54.54.jpg", { width: 800 })}
+                    src={getOptimizedImageUrl("https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_10.54.54.jpg", { width: 800 })}
                     alt="CEO of Elmas by Abhinandan Jewellers"
                     fill
                     priority
