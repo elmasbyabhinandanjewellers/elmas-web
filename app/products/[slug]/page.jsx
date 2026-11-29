@@ -1,11 +1,13 @@
 import ProductDetailClient from "./ProductDetailClient";
+import { getOptimizedImageUrl } from "@/lib/cloudinary";
 
 const getImageUrl = (image) => {
   if (!image) return null;
-  if (typeof image === "string") return image;
-  if (image?.url) return image.url;
-  if (image?.secure_url) return image.secure_url;
-  return null;
+  let raw = null;
+  if (typeof image === "string") raw = image;
+  else if (image?.url) raw = image.url;
+  else if (image?.secure_url) raw = image.secure_url;
+  return raw ? getOptimizedImageUrl(raw, { width: 1200 }) : null;
 };
 
 export async function generateMetadata({ params }) {

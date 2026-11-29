@@ -37,7 +37,7 @@ function FourImageFrame({ images }) {
           }`}
         >
           <img
-            src={src}
+            src={getOptimizedImageUrl(src, { width: 800 })}
             alt={`Elmas visual ${index + 1}`}
             className="w-full h-full object-cover object-center"
           />

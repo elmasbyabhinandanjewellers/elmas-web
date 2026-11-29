@@ -2,6 +2,7 @@
 
 import { useState, useCallback, useMemo, useEffect, useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { useRouter } from "next/navigation";
 import {
   Heart,
@@ -449,11 +450,15 @@ export default function ProductDetailClient({ slug }) {
                   }`}
                 >
                   {item.type === "image" ? (
-                    <img
-                      src={getOptimizedImageUrl(item.src, { width: 200 })}
-                      alt={`${product.name} view ${i + 1}`}
-                      className="w-full h-full object-contain"
-                    />
+                    <div className="relative w-full h-full">
+                      <Image
+                        src={item.src}
+                        alt={`${product.name} view ${i + 1}`}
+                        fill
+                        sizes="80px"
+                        className="object-contain"
+                      />
+                    </div>
                   ) : (
                     <>
                       <div className="w-full h-full flex items-center justify-center bg-[#FAF7F2]">
@@ -509,11 +514,16 @@ export default function ProductDetailClient({ slug }) {
                       />
                     </div>
                   ) : (
-                    <img
-                      src={currentMedia?.src}
-                      alt={product.name}
-                      className="w-full h-full object-contain"
-                    />
+                    <div className="relative w-full h-full">
+                      <Image
+                        src={currentMedia?.src}
+                        alt={product.name}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 50vw"
+                        priority
+                        className="object-contain"
+                      />
+                    </div>
                   )}
                 </button>
 

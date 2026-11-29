@@ -347,7 +347,9 @@ export default function Navbar() {
                           <div className="h-11 w-11 flex-shrink-0 overflow-hidden rounded-xl bg-cream-100">
                             {item.image ? (
                               <Image
-                                src={item.image}
+                                src={getOptimizedImageUrl(item.image, {
+                                  width: 200,
+                                })}
                                 alt={item.title || "Search result"}
                                 width={44}
                                 height={44}

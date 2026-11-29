@@ -5,6 +5,19 @@ import { getAllCollections } from "@/api/collections/collectionApi";
 
 const CollectionsContext = createContext(null);
 
+const sortByOrder = (items = []) => {
+  if (!Array.isArray(items)) return [];
+  const hasSortOrder = items.some((it) => typeof it?.sortOrder === "number");
+  if (!hasSortOrder) return items;
+  return [...items].sort((a, b) => {
+    const orderA =
+      typeof a?.sortOrder === "number" ? a.sortOrder : Number.MAX_SAFE_INTEGER;
+    const orderB =
+      typeof b?.sortOrder === "number" ? b.sortOrder : Number.MAX_SAFE_INTEGER;
+    return orderA - orderB;
+  });
+};
+
 export function CollectionsProvider({ children }) {
   const [collections, setCollections] = useState([]);
   const [collectionLoading, setCollectionLoading] = useState(true);
@@ -24,7 +37,9 @@ export function CollectionsProvider({ children }) {
         res ||
         [];
 
-      setCollections(Array.isArray(finalData) ? finalData : []);
+      setCollections(
+        Array.isArray(finalData) ? sortByOrder(finalData) : []
+      );
     } catch (error) {
       setCollectionError(
         error?.response?.data?.message || "Failed to fetch collections"

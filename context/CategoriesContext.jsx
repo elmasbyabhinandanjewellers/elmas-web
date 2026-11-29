@@ -5,6 +5,19 @@ import { getAllCategories } from "@/api/categories/categoryApi";
 
 const CategoriesContext = createContext(null);
 
+const sortByOrder = (items = []) => {
+  if (!Array.isArray(items)) return [];
+  const hasSortOrder = items.some((it) => typeof it?.sortOrder === "number");
+  if (!hasSortOrder) return items;
+  return [...items].sort((a, b) => {
+    const orderA =
+      typeof a?.sortOrder === "number" ? a.sortOrder : Number.MAX_SAFE_INTEGER;
+    const orderB =
+      typeof b?.sortOrder === "number" ? b.sortOrder : Number.MAX_SAFE_INTEGER;
+    return orderA - orderB;
+  });
+};
+
 export function CategoriesProvider({ children }) {
   const [categories, setCategories] = useState([]);
   const [categoryLoading, setCategoryLoading] = useState(true);
@@ -24,7 +37,9 @@ export function CategoriesProvider({ children }) {
         res ||
         [];
 
-      setCategories(Array.isArray(finalData) ? finalData : []);
+      setCategories(
+        Array.isArray(finalData) ? sortByOrder(finalData) : []
+      );
     } catch (error) {
       setCategoryError(
         error?.response?.data?.message || "Failed to fetch categories"

@@ -49,6 +49,12 @@ export default function HeroCarousel() {
   if (!slides.length) return null;
 
   const getSlideImages = (slide) => {
+    if (slide?.image && !slide.image.includes("dxsnvcwif")) {
+      return {
+        desktop: slide.image,
+        mobile: slide.mobileImage && !slide.mobileImage.includes("dxsnvcwif") ? slide.mobileImage : slide.image,
+      };
+    }
 
     const isRamDarbar =
       slide?.title?.toLowerCase()?.includes("ram darbar") ||
@@ -58,9 +64,9 @@ export default function HeroCarousel() {
     if (isRamDarbar) {
       return {
         desktop:
-          "https://res.cloudinary.com/jy0tpdto/image/upload/v1788494956/WhatsApp_Image_2026-09-03_at_13.25.33_1.jpg",
+          "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_13.25.33_1.jpg",
         mobile:
-          "https://res.cloudinary.com/jy0tpdto/image/upload/v1788494957/WhatsApp_Image_2026-09-03_at_13.25.33.jpg",
+          "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_13.25.33.jpg",
       };
     }
 
@@ -72,9 +78,9 @@ export default function HeroCarousel() {
     if (isShankh) {
       return {
         desktop:
-          "https://res.cloudinary.com/jy0tpdto/image/upload/v1788494956/WhatsApp_Image_2026-09-03_at_13.25.31.jpg",
+          "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_13.25.31.jpg",
         mobile:
-          "https://res.cloudinary.com/jy0tpdto/image/upload/v1788494960/WhatsApp_Image_2026-09-03_at_13.25.32.jpg",
+          "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_13.25.32.jpg",
       };
     }
 
@@ -86,9 +92,9 @@ export default function HeroCarousel() {
     if (isGuruJi) {
       return {
         desktop:
-          "https://res.cloudinary.com/jy0tpdto/image/upload/v1788494958/WhatsApp_Image_2026-09-03_at_13.25.35_2.jpg",
+          "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_13.25.35_2.jpg",
         mobile:
-          "https://res.cloudinary.com/jy0tpdto/image/upload/v1788494958/WhatsApp_Image_2026-09-03_at_13.25.36.jpg",
+          "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_13.25.36.jpg",
       };
     }
 
@@ -100,9 +106,9 @@ export default function HeroCarousel() {
     if (isPurses) {
       return {
         desktop:
-          "https://res.cloudinary.com/jy0tpdto/image/upload/v1788494957/WhatsApp_Image_2026-09-03_at_13.25.34.jpg",
+          "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_13.25.34.jpg",
         mobile:
-          "https://res.cloudinary.com/jy0tpdto/image/upload/v1788494958/WhatsApp_Image_2026-09-03_at_13.25.34_1.jpg",
+          "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_13.25.34_1.jpg",
       };
     }
 
@@ -114,9 +120,9 @@ export default function HeroCarousel() {
     if (isGifting) {
       return {
         desktop:
-          "https://res.cloudinary.com/jy0tpdto/image/upload/v1788494957/WhatsApp_Image_2026-09-03_at_13.25.35_1.jpg",
+          "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_13.25.35_1.jpg",
         mobile:
-          "https://res.cloudinary.com/jy0tpdto/image/upload/v1788494958/WhatsApp_Image_2026-09-03_at_13.25.35.jpg",
+          "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-03_at_13.25.35.jpg",
       };
     }
 

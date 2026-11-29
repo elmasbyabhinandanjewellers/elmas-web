@@ -216,7 +216,7 @@ function OrderCard({ order, fmt }) {
                 <div className="w-14 h-14 sm:w-16 sm:h-16 bg-cream-100 border border-cream-200 flex-shrink-0 overflow-hidden">
                   {item.image && (
                     <img
-                      src={item.image}
+                      src={getOptimizedImageUrl(item.image, { width: 200 })}
                       alt={item.productName || item.title}
                       className="w-full h-full object-contain"
                     />

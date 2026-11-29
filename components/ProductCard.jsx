@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Heart, ShoppingBag } from "lucide-react";
 import { toast } from "sonner";
 import { useRouter } from "next/navigation";
@@ -141,10 +142,13 @@ export default function ProductCard({ product }) {
         }}
       >
         {images.map((img, index) => (
-          <img
+          <Image
             key={index}
             src={img}
             alt={product?.name || "Product"}
+            fill
+            sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+            priority={index === 0}
             className={`absolute inset-0 w-full h-full object-contain transition-all duration-700 ease-in-out group-hover:scale-[1.03] ${
               activeImage === index
                 ? "opacity-100 translate-x-0"
