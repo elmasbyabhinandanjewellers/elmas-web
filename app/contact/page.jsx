@@ -102,7 +102,7 @@ export default function ContactPage() {
       <DynamicHeroBanner
         page="contact"
         position="hero"
-        fallbackImage="https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/_DSC4812.jpg"
+        fallbackImage="https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/_DSC4812.jpg"
         fallbackEyebrow="THE ABHINANDAN STORY"
         fallbackTitle="The Elmas"
         fallbackSubtitle="999 Silver | Silver Gifting | God Idols & More...."

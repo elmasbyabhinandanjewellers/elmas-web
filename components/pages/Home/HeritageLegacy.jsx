@@ -10,7 +10,7 @@ export default function HeritageLegacy() {
           <div className="relative h-[480px]">
             <div className="absolute left-0 md:left-10 top-0 w-[65%] md:w-[50%] h-[78%] overflow-hidden border-4 border-white shadow-xl bg-cream-100">
               <img
-                src={getOptimizedImageUrl("https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.02.28.jpg", { width: 800 })}
+                src={getOptimizedImageUrl("https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.02.28.jpg", { width: 800 })}
                 alt="Heritage Atelier"
                 className="w-full h-full object-cover"
               />
@@ -18,7 +18,7 @@ export default function HeritageLegacy() {
 
             <div className="absolute right-0 bottom-0 w-[52%] h-[52%] overflow-hidden border-4 border-white shadow-2xl">
               <img
-                src={getOptimizedImageUrl("https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.02.28_1.jpg", { width: 800 })}
+                src={getOptimizedImageUrl("https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.02.28_1.jpg", { width: 800 })}
                 alt="Craft"
                 className="w-full h-full object-cover"
               />
