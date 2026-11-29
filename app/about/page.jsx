@@ -11,17 +11,17 @@ import DynamicHeroBanner from "@/components/pages/AboutUs/DynamicBanner";
 import { getOptimizedImageUrl } from "@/lib/cloudinary";
 
 const collageImages = [
-  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.21.04.jpg",
-  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.12.28.jpg",
-  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.12.28_1.jpg",
-  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.21.04_1.jpg",
+  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.21.04.jpg",
+  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.12.28.jpg",
+  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.12.28_1.jpg",
+  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.21.04_1.jpg",
 ];
 
 const atelierImages = [
-  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.12.28_1.jpg",
-  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.12.28.jpg",
-  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.12.27_1.jpg",
-  "https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.12.27.jpg",
+  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.12.28_1.jpg",
+  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.12.28.jpg",
+  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.12.27_1.jpg",
+  "https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/WhatsApp_Image_2026-09-02_at_18.12.27.jpg",
 ];
 
 function FourImageFrame({ images }) {
@@ -72,7 +72,7 @@ export default function AboutPage() {
       <DynamicHeroBanner
         page="about"
         position="hero"
-        fallbackImage="https://pub-216024af188c4824917b71c4906c7501.r2.dev/jy0tpdto/_DSC4776.jpg"
+        fallbackImage="https://cdn.elmasbyabhinandanjewellers.com/jy0tpdto/_DSC4776.jpg"
         fallbackEyebrow="THE ABHINANDAN STORY"
         fallbackTitle="The Elmas"
         fallbackSubtitle="999 Silver | Silver Gifting | God Idols & More...."
