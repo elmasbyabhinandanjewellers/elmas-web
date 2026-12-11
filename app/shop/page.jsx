@@ -22,7 +22,6 @@ const parseFiltersFromSearchParams = (sp) => {
 
   const minPriceParam = sp?.get("minPrice");
   const maxPriceParam = sp?.get("maxPrice");
-  const limitParam = sp?.get("limit");
 
   return {
     category,
@@ -30,7 +29,6 @@ const parseFiltersFromSearchParams = (sp) => {
     search,
     minPrice: minPriceParam ? Number(minPriceParam) : 0,
     maxPrice: maxPriceParam ? Number(maxPriceParam) : MAX_PRICE,
-    limit: limitParam ? Number(limitParam) : 100,
   };
 };
 
@@ -65,7 +63,6 @@ function ShopPageContent() {
   useEffect(() => {
     const params = {
       isActive: true,
-      limit: appliedFilters.limit || 100,
       sort,
     };
 
@@ -109,7 +106,6 @@ function ShopPageContent() {
       search: "",
       minPrice: 0,
       maxPrice: MAX_PRICE,
-      limit: 100,
     };
 
     setFilters(reset);

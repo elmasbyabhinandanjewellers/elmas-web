@@ -172,7 +172,7 @@ export default function ProductDetailClient({ slug }) {
 
   useEffect(() => {
     if (!products.length) {
-      fetchProducts({ limit: 100 });
+      fetchProducts();
     }
   }, [products.length]);
 
